@@ -174,7 +174,7 @@ Sources:
     # The prompt carries whole source pages, so it is passed on stdin: Windows
     # caps a command line at 32k and CreateProcess refuses anything longer.
     result = subprocess.run(
-        [claude_cli(), "-p", "--model", "claude-sonnet-5-5"],
+        [claude_cli(), "-p", "--model", "claude-sonnet-5-6"],
         input=full_prompt,
         capture_output=True,
         text=True,
